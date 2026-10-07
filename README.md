@@ -5,3 +5,4 @@
 </p>
 
 hi i will make this all pretty looking later, but im mostly always semi-afk. i do see yalls whispers but i am usually too busy throwing peoples game in overwatch to respond back :(
+ please pleas whisper to catch my attention, i am always happy to interact with the overwatch people ^_^
